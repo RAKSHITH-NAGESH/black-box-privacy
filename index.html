@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Box privacy policy</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161616);--ink:light-dark(#141414,#ececec);--soft:light-dark(#555,#a8a8a8);--line:light-dark(#dcdcdc,#333)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Georgia,"Times New Roman",serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:56px 20px 80px}
+h1{font:600 36px/1.1 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0 0 8px}
+h2{font:600 19px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;margin:36px 0 8px}
+p,li{margin:0 0 12px}
+ul{padding-left:22px}
+.meta{color:var(--soft);font-size:15px;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.sum{border-left:3px solid var(--ink);padding:4px 0 4px 16px;margin:0 0 8px}
+</style>
+</head>
+<body>
+<main>
+<h1>Black Box privacy policy</h1>
+<p class="meta">Black Box is an app for Jira Cloud, built on Atlassian Forge. Effective 22 December 2026.</p>
+
+<p class="sum">In short: Black Box reads your Jira data only to show you its analysis, as you and with your Jira permissions. The only things it keeps are a project's Black Box settings, stored in Atlassian's own Forge storage. It sends nothing to any other server, and it does not track, sell or share anything.</p>
+
+<h2>What Black Box reads</h2>
+<p>When someone opens Black Box in Jira (its project page, its panel on a work item, or its Rovo agent), it reads from that Jira site, as that person, so Jira's permissions decide what it can see:</p>
+<ul>
+<li>the project, its releases (versions) and the work items in the releases chosen in setup;</li>
+<li>those work items' change history and comments, including who made each change or comment (their Jira display name and account ID);</li>
+<li>the site's statuses, time-tracking setting and story point fields.</li>
+</ul>
+<p>This data is used only to work out the analysis shown on screen at that moment. Black Box does not keep a copy of it.</p>
+
+<h2>What Black Box stores</h2>
+<p>For each Jira project where a project admin sets it up, Black Box stores one record of settings:</p>
+<ul>
+<li>which releases to explain, and their promised dates;</li>
+<li>the client's name and the cost of one team day, as typed in setup;</li>
+<li>what each Jira status means (for example "waiting on the client");</li>
+<li>whether sizes come from estimates or story points, and how many days one story point is;</li>
+<li>for the people in those releases, their Jira account ID and the side they count as (our team, the client or another team). This is the only personal data Black Box stores. It does not store names, email addresses or comment text.</li>
+</ul>
+<p>The settings are stored in Atlassian Forge storage, which Atlassian hosts. Black Box runs on Atlassian's platform and has no servers of its own.</p>
+
+<h2>Who can see and change it</h2>
+<p>People who can open the Jira project can see Black Box's analysis and its settings. Only the project's admins can change the settings.</p>
+
+<h2>What Black Box does not do</h2>
+<ul>
+<li>It does not send data to any server outside Atlassian.</li>
+<li>It does not use analytics, tracking, cookies or advertising.</li>
+<li>It does not sell, rent or share data with anyone.</li>
+<li>It does not change anything in your Jira. It only reads.</li>
+<li>Its own code calls no AI models. When you use the Black Box agent in Rovo, the agent's wording is written by Atlassian Rovo from the figures Black Box returns, under Atlassian's terms for Rovo.</li>
+</ul>
+
+<h2>How long it is kept</h2>
+<p>A project's settings are kept until a project admin changes them, or until the app is uninstalled from the site. Error messages may appear in the app's logs on Atlassian's platform, which Atlassian keeps for a limited time.</p>
+
+<h2>Your choices</h2>
+<p>A project admin can change the settings at any time on the Black Box page in the project. To have a project's settings deleted, or to ask any question about this policy, use the customer support contact shown on Black Box's installation page.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+</main>
+</body>
+</html>
